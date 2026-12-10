@@ -1,0 +1,18 @@
+/* COULEURS ET VALEURS */
+:root {
+  --green: #b7e65b;
+  --dark: #14221c;
+  --background: #ffffff;
+  --surface: #f4f7f1;
+  --text: #14221c;
+  --muted: #68736c;
+  --border: #e2e8df;
+}
+
+:root[data-theme="dark"] {
+  --background: #101815;
+  --surface: #19231f;
+  --text: #f4f7f1;
+  --muted: #b4c0b8;
+  --border: #344139;
+}

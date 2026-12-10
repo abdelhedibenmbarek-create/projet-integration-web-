@@ -1,0 +1,3 @@
+/* CLASSES UTILITAIRES */
+.eyebrow { color: var(--muted); font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+.is-hidden { display: none !important; }
